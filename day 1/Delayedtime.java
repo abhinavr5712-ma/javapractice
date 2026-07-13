@@ -1,4 +1,4 @@
-class Solution {
+class Delayedtime {
     public int findDelayedArrivalTime(int arrivalTime, int delayedTime) {
       int rt = arrivalTime+delayedTime;
       if(rt == 24)

@@ -1,4 +1,4 @@
-class Solution {
+class Circlecuts{
     public int numberOfCuts(int n) {
     if (n== 1)
     return 0;
