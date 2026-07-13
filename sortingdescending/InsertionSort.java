@@ -1,6 +1,6 @@
-package day17;
+
 import java.util.Arrays;
-public class InsertionSortDemo {
+public class InsertionSort {
     public static void insertionSortDescending(int[] arr) {
         int n = arr.length;
         for (int i = 1; i < n; i++) {
